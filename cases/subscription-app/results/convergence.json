@@ -1,0 +1,30 @@
+{
+  "alone": {
+    "worst_rhat": 1.0261022890551041,
+    "seconds": 451
+  },
+  "alone_with_interest": {
+    "worst_rhat": 1.0284343436786567,
+    "seconds": 477
+  },
+  "test_as_belief": {
+    "worst_rhat": 1.0756594656176992,
+    "seconds": 507
+  },
+  "held_mid": {
+    "worst_rhat": 1.0192941224160053,
+    "seconds": 463
+  },
+  "held_low": {
+    "worst_rhat": 1.009330505085115,
+    "seconds": 457
+  },
+  "held_high": {
+    "worst_rhat": 1.0158420192696354,
+    "seconds": 461
+  },
+  "held_with_interest": {
+    "worst_rhat": 1.0203580687925378,
+    "seconds": 469
+  }
+}

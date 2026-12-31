@@ -1,0 +1,78 @@
+{
+  "markets_run": 6,
+  "never_settled": [
+    1005
+  ],
+  "markets_counted": 5,
+  "worst_rhat": 1.159115478186479,
+  "alone_search_as_multiple_of_truth": {
+    "average": 4.258326981989847,
+    "lowest": 4.06001779351893,
+    "highest": 4.544677105096403
+  },
+  "alone_social_as_multiple_of_truth": {
+    "average": 0.9293810981002222,
+    "lowest": 0.8626164110104264,
+    "highest": 0.973039668412493
+  },
+  "alone_tv_as_multiple_of_truth": {
+    "average": 0.642881305913869,
+    "lowest": 0.5506615956449166,
+    "highest": 0.6932794577805057
+  },
+  "alone_email_as_multiple_of_truth": {
+    "average": 0.8866522879470828,
+    "lowest": 0.6083960679306053,
+    "highest": 1.242310860888869
+  },
+  "corrected_search_as_multiple_of_truth": {
+    "average": 0.8394832462104432,
+    "lowest": 0.6944312745011377,
+    "highest": 0.9979623841045258
+  },
+  "corrected_social_as_multiple_of_truth": {
+    "average": 0.9762201393386416,
+    "lowest": 0.8746121188284111,
+    "highest": 1.0865354598926853
+  },
+  "corrected_tv_as_multiple_of_truth": {
+    "average": 0.9393932030120183,
+    "lowest": 0.8247440286812665,
+    "highest": 1.056695291683068
+  },
+  "corrected_email_as_multiple_of_truth": {
+    "average": 1.5407192066774242,
+    "lowest": 0.6527174166829997,
+    "highest": 2.6034918065206796
+  },
+  "gain_platforms": {
+    "average": -1333381.0293815937,
+    "lowest": -1392397.3841476026,
+    "highest": -1238491.3612201866,
+    "markets_with_a_gain": 0
+  },
+  "gain_model_alone": {
+    "average": -1235625.5632271834,
+    "lowest": -1361566.930675147,
+    "highest": -1102662.6744947457,
+    "markets_with_a_gain": 0
+  },
+  "gain_corrected_ignoring_cancellations": {
+    "average": 1497307.0392383086,
+    "lowest": 1362543.859021437,
+    "highest": 1739179.1459650295,
+    "markets_with_a_gain": 5
+  },
+  "gain_corrected": {
+    "average": 1895606.8445944476,
+    "lowest": 1785932.2608690143,
+    "highest": 1973269.0739229447,
+    "markets_with_a_gain": 5
+  },
+  "gain_perfect_knowledge": {
+    "average": 2066253.8438015457,
+    "lowest": 1964572.6003779983,
+    "highest": 2178244.564670054,
+    "markets_with_a_gain": 5
+  }
+}
